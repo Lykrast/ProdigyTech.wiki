@@ -1,3 +1,21 @@
 # **This wiki is only for CraftTweaker integration. For gameplay wiki, check out the [Official FTB Wiki](https://ftb.gamepedia.com/Prodigy_Tech).**
 
-In construction
+## Basic tier
+
+[[Explosion Furnace]]
+
+[[Rotary Grinder]]
+
+[[Heat Sawmill]]
+
+## Circuits tier
+
+[[Solderer]]
+
+[[Magnetic Reassembler]]
+
+## Primordium tier
+
+[[Primordialis Reactor]]
+
+[[Atomic Reshaper]]
