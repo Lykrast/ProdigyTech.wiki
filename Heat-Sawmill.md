@@ -5,14 +5,14 @@
 ***
 `addRecipe(IItemStack/IOreDictEntry in, IItemStack out, @Optional int time)`
 
-Adds a recipe that takes `in` as input and gives `out` in `time` ticks (at 80°C). If time is omitted it defaults to the config's base value.
+Adds a recipe that takes `in` as input and gives `out` in `time` ticks (at 80°C). If `time` is omitted it defaults to the config's base value.
 
 _Note: if an item has both a valid itemstack recipe and oredict recipe, the itemstack recipe takes priority_
 
 ***
 `addRecipe(IItemStack/IOreDictEntry in, IItemStack out, IItemStack sec, @Optional int time)`
 
-Adds a recipe that takes `in` as input and gives `out` and `sec` in `time` ticks (at 80°C). If time is omitted it defaults to the config's base value.
+Adds a recipe that takes `in` as input and gives `out` and `sec` in `time` ticks (at 80°C). If `time` is omitted it defaults to the config's base value.
 
 _Note: if an item has both a valid itemstack recipe and oredict recipe, the itemstack recipe takes priority_
 
