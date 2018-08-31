@@ -10,7 +10,7 @@ _Note: if an item has both a valid itemstack recipe and oredict recipe, the item
 ***
 `addRecipeMulti(IItemStack in, int primordium, int time, IItemStack[] outputs, @Optional int[] weights)`
 
-Adds a recipe that takes `in` as input and gives a random item from `outputs` in `time` ticks (at 250°C) for `primordium` Primordium units, respecting the weights in `weights`. If `weights` is omitted it defaults to 1 to all items (aka all items equally likely).
+Adds a recipe that takes `in` as input and gives a random item from `outputs` in `time` ticks (at 250°C) for `primordium` Primordium units, respecting the weights in `weights`. If `weights` is omitted it defaults to 1 to all items (all items equally likely).
 
 If `weights` is specified, it must be the same size as `outputs`. The nth item in `outputs` will have the nth number in `weights` as weight. Items with higher weights will be pulled more often.
 
