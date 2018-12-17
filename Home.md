@@ -14,6 +14,8 @@
 
 [[Magnetic Reassembler]]
 
+[[Ore Refinery]]
+
 ## Primordium tier
 
 [[Primordialis Reactor]]
